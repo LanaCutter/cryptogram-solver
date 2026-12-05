@@ -12,7 +12,7 @@ Cryptography class final project to solve cryptograms.
 
 
 
-- \*\*data\_merged\_valid\_words.txt\*\* – Original file obtained from `https://huggingface.co/datasets/ryanjosephkamp/english-openlist/blob/main/data/merged\_valid\_words.txt`
+- \*\*data\_merged\_valid\_words.txt\*\* – Original file obtained from [English Open Word List (Hugging Face)](https://huggingface.co/datasets/ryanjosephkamp/english-openlist/blob/main/data/merged_valid_words.txt)
 
 
 
