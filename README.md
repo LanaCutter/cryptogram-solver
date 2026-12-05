@@ -6,6 +6,7 @@
 
 Cryptography class final project to solve cryptograms.
 
+Warning: the wordlist used is not censored.
 
 
 ## Credits
